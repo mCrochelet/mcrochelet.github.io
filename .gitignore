@@ -1,0 +1,15 @@
+.DS_Store
+*.log
+node_modules/
+
+# Tooling — local only, never part of the deployed site
+.claude/
+.impeccable/
+
+# Project context docs — used locally by the impeccable skill, not served publicly
+PRODUCT.md
+DESIGN.md
+
+# OG card generator + raw headshot source — kept local; og.jpg (the baked card) ships
+og-card.html
+IMG_0061.jpeg

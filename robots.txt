@@ -1,0 +1,7 @@
+# crochelet.io — all crawlers welcome, including AI answer engines
+# (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, anthropic-ai,
+#  PerplexityBot, Google-Extended, Applebot-Extended, CCBot, Bytespider).
+User-agent: *
+Allow: /
+
+Sitemap: https://crochelet.io/sitemap.xml
