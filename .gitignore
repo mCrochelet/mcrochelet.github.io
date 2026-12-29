@@ -3,8 +3,11 @@
 node_modules/
 
 # Tooling — local only, never part of the deployed site
+# (the shared skill packs in .claude/ are the exception, added with `git add -f`:
+# see .claude/skills/README.md)
 .claude/
 .impeccable/
+.superpowers/
 
 # Project context docs — used locally by the impeccable skill, not served publicly
 PRODUCT.md
